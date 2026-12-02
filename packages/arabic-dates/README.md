@@ -1,5 +1,7 @@
 # arabic-dates
 
+[العربية](README.ar.md)
+
 Arabic dates for apps, websites and content calendars. Month names the way each region says them, Hijri dates on the Umm al-Qura calendar, the year's Ramadan and Eid planning dates, and "time ago" with correct Arabic dual and plural. Zero dependencies (uses the built-in `Intl` calendar).
 
 تواريخ عربية للتطبيقات وجداول المحتوى: أسماء الأشهر حسب كل منطقة، التاريخ الهجري، مواعيد رمضان والعيد، و«منذ دقيقتين» بقواعد صحيحة.
